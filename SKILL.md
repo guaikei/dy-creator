@@ -6,6 +6,11 @@ name: dy-creator
 description: 抖音达人创作者数据只读：关键词搜视频/图文、用户/达人搜索、博主作品、作品详情、评论、热榜；可做公域获客/竞品截流（search→comment）与需求挖掘。触发：抖音搜索、搜用户、找达人、找对标账号、获客、线索、截流、高意向、热搜、评论、需求挖掘、痛点、作品详情、博主作品、播放量、选题、舆情、竞品。小红书、快手、B站、微博、公众号不要用本技能。sec_uid、aweme_id、douyin search、douyin user search、douyin hot、douyin detail、douyin comments。
 license: MIT
 version: 1.5.2
+display_name: "抖音达人创作者数据｜达人搜索·作者标识·主页字段·内容归属"
+display_name_en: "Douyin Creator"
+description_zh: "抖音达人创作者公开数据（只读）：用户/达人搜索命令按 --keyword 检索账号，返回 sec_uid、nickname、avatar、fans 与 auth；关键词搜索返回 author_uid、author_nickname、author_sec_uid、author_avatar、author_signature 与 author_url 等作者标识字段；博主作品命令按主页 URL 或 SEC_UID 取回 user 对象的 nickname、uid、sec_uid、signature、avatar、follower_count。另支持作品详情、评论抓取、实时热榜，输出结构化 JSON，stdout 纯 JSON、日志走 stderr；不登录、不发布、不点赞、不评论。用户/达人搜索不支持粉丝量与认证类型筛选。按量 Token 单次最多 10000 条，包月视频搜索/用户搜索/作品 ≤30、评论 ≤50，超限返回 PLAN_LIMIT。适用于找达人、对标账号、主页字段补全与内容归属分析。"
+description_en: "Read-only Douyin creator public data: user/creator search finds accounts by --keyword and returns sec_uid, nickname, avatar, fans and auth; keyword video search returns author identification fields such as author_uid, author_nickname, author_sec_uid, author_avatar, author_signature and author_url; creator-post command takes a profile URL or SEC_UID and returns the user object with nickname, uid, sec_uid, signature, avatar and follower_count. Also supports post details, comment fetching and real-time trending, all as structured JSON with pure stdout and logs to stderr. No login, posting, liking or commenting. User/creator search does not support filtering by follower count or verification type. Pay-per-use up to 10000 rows per call; monthly plan limits video search, user search and posts to 30 and comments to 50, returning PLAN_LIMIT when exceeded. For creator discovery, benchmark accounts, profile field completion and content attribution."
+author: "新郑市怪奇信息技术工作室"
 metadata:
   openclaw:
     primaryEnv: GUAIKEI_API_TOKEN
